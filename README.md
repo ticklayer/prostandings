@@ -1,5 +1,7 @@
 # ProStandings — Live 4-Sport Standings, Tiebreakers & Remote MCP
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-ticklayer-prostandings-7ccb569d/badge.svg)](https://www.tensorblock.co/mcp/servers/github-ticklayer-prostandings-7ccb569d)
+
 **ProStandings** ([www.prostandings.com](https://www.prostandings.com)) is an independent, zero-JavaScript sports statistics and analytics publication covering North American **Pro Football (NFL)**, **Pro Basketball (NBA)**, **Pro Baseball (MLB)**, and **Pro Hockey (NHL)** — 124 franchises, official multi-team tiebreakers, deterministic Monte Carlo projections, magic/elimination numbers, reverse draft order, and multi-decade archives (1946–present).
 
 This public repository contains the **Agent Skill (`skills/prostandings/SKILL.md`)**, **Official MCP Registry manifest (`server.json`)**, and **Glama metadata (`glama.json`)** for connecting AI assistants, coding agents, and developer tools directly to ProStandings.
