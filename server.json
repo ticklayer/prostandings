@@ -1,8 +1,8 @@
 {
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "com.prostandings/prostandings",
-  "title": "ProStandings — Live NFL, NBA, MLB & NHL Standings",
-  "description": "Independent live and multi-decade North American pro football, basketball, baseball, and hockey standings, official tiebreakers, playoff picture, magic numbers, draft order, and Monte Carlo projections.",
+  "title": "ProStandings \u2014 Live NFL, NBA, MLB & NHL Standings",
+  "description": "Live NFL, NBA, MLB & NHL standings, tiebreakers, magic numbers, draft order & archives.",
   "version": "1.0.0",
   "websiteUrl": "https://www.prostandings.com",
   "repository": {
